@@ -239,8 +239,7 @@ adb 输出是 UTF-8，程序用 `MultiByteToWideChar(CP_UTF8, ...)` 转换后再
 - Windows 11 26200
 - MinGW-w64 GCC 16.1.0（UCRT64）
 - adb 1.0.41 / 36.0.0
-- 设备：Redmi K70 至尊版（`rothko` / `2407FRK8EC` / Android 17 / OS 4.0）
-- 无线调试实测：`192.168.5.11:5555` 连接成功，1 MB 文件推送 0.004 秒
+- 设备：Redmi K70 至尊版（`rothko` / Android 17 / OS 4.0）
 
 ---
 
